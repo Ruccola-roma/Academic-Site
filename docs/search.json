@@ -7,6 +7,13 @@
     "text": "Intensive Course in Causal Inference with R | Faculty of Law, Kobe University | August 2024\n- Completed training in causal inference using R, covering regression analysis, propensity-score methods,\ndifference-in-differences, regression discontinuity designs, and instrumental variables.\n- Conducted hands-on exercises using R and RStudio.\nJoint Sessions on Qualitative Comparative Analysis (QCA) | Kobe University | April – August 2024\n- Completed QCA-based replication exercises using R, covering crisp-set, fuzzy-set, multi-value, time-differencing, and temporal QCA.\n- Participated in collaborative research sessions and workshops involving researchers and students from Waseda University and the University of Antwerp."
   },
   {
+    "objectID": "CV.html#research-training-academic-collaboration",
+    "href": "CV.html#research-training-academic-collaboration",
+    "title": "Short Curriculum Vitae",
+    "section": "",
+    "text": "Intensive Course in Causal Inference with R | Faculty of Law, Kobe University | August 2024\n- Completed training in causal inference using R, covering regression analysis, propensity-score methods,\ndifference-in-differences, regression discontinuity designs, and instrumental variables.\n- Conducted hands-on exercises using R and RStudio.\nJoint Sessions on Qualitative Comparative Analysis (QCA) | Kobe University | April – August 2024\n- Completed QCA-based replication exercises using R, covering crisp-set, fuzzy-set, multi-value, time-differencing, and temporal QCA.\n- Participated in collaborative research sessions and workshops involving researchers and students from Waseda University and the University of Antwerp."
+  },
+  {
     "objectID": "CV.html#scholarships-awards",
     "href": "CV.html#scholarships-awards",
     "title": "Short Curriculum Vitae",
@@ -19,6 +26,13 @@
     "title": "Short Curriculum Vitae",
     "section": "POLICY & INTERNATIONAL ACTIVITIES",
     "text": "POLICY & INTERNATIONAL ACTIVITIES\nNEXT Young Talents | ISPI, Bocconi University, and OECD | February – May 2026\n- Completed three expert-led virtual masterclasses in Italian covering geopolitical transformations, artificial intelligence and its societal responsibilities, and data literacy and political communication.\n- Represented Germany as a G20 Sherpa in a simulated multilateral negotiation during the NEXT Milan Forum, contributing to policy drafting on critical raw materials and international economic coordination.\nVolunteer | Arctic Circle Rome Forum – Polar Dialogue Rome, Italy | March 2026\n- Supported session operations, participant guidance, and event logistics at an international forum hosted at the National Research Council of Italy (CNR).\nModel European Union | Delegation of the European Union to Japan | March – July 2024\n- Selected to represent Sweden in a simulation of EU climate policymaking.\n- Drafted policy positions and participated in structured negotiations.\nIntercultural Academic Exchange | Kobe University – MIRAI Programme | 2022\n- Participated as a Kobe University student in discussions and student presentations with international students selected for the Japanese Government-sponsored MIRAI Programme.\nGroup Presenter | 43rd Nagoya Joint Seminar on International Relations | September 2021\n- Delivered a collaborative presentation (Determinants of the Electoral Gains of the Sweden Democrats: Shifting Nordic Migration Policies) with teammates, examining political shifts and migration policy debates in the Nordic context."
+  },
+  {
+    "objectID": "CV.html#work-experience",
+    "href": "CV.html#work-experience",
+    "title": "Short Curriculum Vitae",
+    "section": "WORK EXPERIENCE",
+    "text": "WORK EXPERIENCE\nData Management Support | Japan Cultural Institute in Rome | April – May 2025\nOrganised and managed survey data using Microsoft Excel in a Japanese- and Italian-speaking environment.\nTeaching Assistant | Faculty of Global Human Sciences | Kobe University | April – August 2024\nSupported students’ written assignments and Excel tasks in seminars on intercultural understanding.\nProvided feedback on the structure and clarity of written work.\nEducational Tutor | Tomonokai Co., Ltd., Japan | 2021–2024\nProvided individualised tutoring in humanities and social sciences.\nTeaching Assistant – Summer Programme | Global Education Centre, Kobe University | August 2022\nSupported classroom communication in Japanese and Korean and assisted students with learning materials."
   },
   {
     "objectID": "index.html",
@@ -77,20 +91,6 @@
     "text": "Master’s Thesis\n\nEfficiency and Inclusion: Social Investment in the Knowledge Economy in Europe and Italy\nSapienza University of Rome, Faculty of Law | 2025–2026 | Supervisor: Prof. Angelo Castaldo\n\nConducted comparative empirical research on social investment and social inclusion across 24 EU member states using R and data primarily from Eurostat.\nMethodology: Applied output-oriented, variable-returns-to-scale, multi-output Data Envelopment Analysis (DEA) to estimate relative cross-country conversion efficiency. Combined education-related efficiency scores with panel regression models to examine associations between measured conversion efficiency, active labour-market policy expenditure, their interaction, and social exclusion.\nIndicators: Analysed NEET rates, in-work poverty rates, and the at-risk-of-poverty or social exclusion (AROPE) rates.\nExploratory Extension: Incorporated exploratory indicators capturing green and digital (“twin”) transition readiness into an extended model specification to examine how structural transformation interacts with social inclusion outcomes.\nCase Study: Conducted an institutional case study of Italy, focusing on territorial disparities, the school-to-work transition system, and its administrative capacity."
   },
   {
-    "objectID": "research.html#undergraduate-research",
-    "href": "research.html#undergraduate-research",
-    "title": "Research",
-    "section": "Undergraduate Research",
-    "text": "Undergraduate Research\n\nComparative Analysis of Factors Contributing to Better University Performance Through the Bologna Process: A Focus on Italian Educational Reforms\nKobe University, Faculty of Global Human Sciences | 2023–2024\n\nConducted a comparative policy analysis of higher-education performance across 12 European countries using OECD Education at a Glance data and Microsoft Excel.\nMethodology: Applied fuzzy-set Qualitative Comparative Analysis (fsQCA) to examine configurations of five institutional conditions: university autonomy, evaluation systems, governance structures, public funding, and implementation of the Lisbon Recognition Convention.\nCase Study: Conducted an institutional case study of Italy, focusing on political instability and fragmented or discontinuous educational reforms."
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "About this site\n\n1 + 1\n\n[1] 2"
-  },
-  {
     "objectID": "research.html#bachelors-thesis",
     "href": "research.html#bachelors-thesis",
     "title": "Research",
@@ -98,17 +98,10 @@
     "text": "Bachelor’s Thesis\n\nComparative Analysis of Factors Contributing to Better University Performance Through the Bologna Process: A Focus on Italian Educational Reforms\nKobe University, Faculty of Global Human Sciences | 2023–2024 | Supervisor: Prof. Sho Niikawa\n\nConducted a comparative policy analysis of higher-education performance across 12 European countries using OECD Education at a Glance data and Microsoft Excel.\nMethodology: Applied fuzzy-set Qualitative Comparative Analysis (fsQCA) to examine configurations of five institutional conditions: university autonomy, evaluation systems, governance structures, public funding, and implementation of the Lisbon Recognition Convention.\nCase Study: Conducted an institutional case study of Italy, focusing on political instability and fragmented or discontinuous educational reforms."
   },
   {
-    "objectID": "CV.html#research-training-academic-collaboration",
-    "href": "CV.html#research-training-academic-collaboration",
-    "title": "Short Curriculum Vitae",
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
     "section": "",
-    "text": "Intensive Course in Causal Inference with R | Faculty of Law, Kobe University | August 2024\n- Completed training in causal inference using R, covering regression analysis, propensity-score methods,\ndifference-in-differences, regression discontinuity designs, and instrumental variables.\n- Conducted hands-on exercises using R and RStudio.\nJoint Sessions on Qualitative Comparative Analysis (QCA) | Kobe University | April – August 2024\n- Completed QCA-based replication exercises using R, covering crisp-set, fuzzy-set, multi-value, time-differencing, and temporal QCA.\n- Participated in collaborative research sessions and workshops involving researchers and students from Waseda University and the University of Antwerp."
-  },
-  {
-    "objectID": "CV.html#work-experience",
-    "href": "CV.html#work-experience",
-    "title": "Short Curriculum Vitae",
-    "section": "WORK EXPERIENCE",
-    "text": "WORK EXPERIENCE\nData Management Support | Japan Cultural Institute in Rome | April – May 2025\nOrganised and managed survey data using Microsoft Excel in a Japanese- and Italian-speaking environment.\nTeaching Assistant | Faculty of Global Human Sciences | Kobe University | April – August 2024\nSupported students’ written assignments and Excel tasks in seminars on intercultural understanding.\nProvided feedback on the structure and clarity of written work.\nEducational Tutor | Tomonokai Co., Ltd., Japan | 2021–2024\nProvided individualised tutoring in humanities and social sciences.\nTeaching Assistant – Summer Programme | Global Education Centre, Kobe University | August 2022\nSupported classroom communication in Japanese and Korean and assisted students with learning materials."
+    "text": "About this site\n\n1 + 1\n\n[1] 2"
   }
 ]
