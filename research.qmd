@@ -1,0 +1,33 @@
+---
+title: "Research"
+---
+
+## Work in Progress
+
+### Productive Efficiency of European Social Policy Expenditure: A Stochastic Frontier Approach
+
+*Research collaboration with Prof. Angelo Castaldo (Sapienza University of Rome)*
+
+-   Extends cross-national efficiency modeling of European social expenditure using **panel Stochastic Frontier Analysis (SFA)** (comparing time-varying inefficiency models and true fixed-effects specifications) to disentangle structural constraints from institutional inefficiency.
+
+## Master’s Thesis
+
+### Efficiency and Inclusion: Social Investment in the Knowledge Economy in Europe and Italy
+
+*Sapienza University of Rome, Faculty of Law \| 2025–2026 \| Supervisor: Prof. Angelo Castaldo*
+
+- Conducted comparative empirical research on social investment and social inclusion across 24 EU member states using R and data primarily from Eurostat.
+- **Methodology**: Applied output-oriented, variable-returns-to-scale, multi-output Data Envelopment Analysis (DEA) to estimate relative cross-country conversion efficiency. Combined education-related efficiency scores with **panel regression models** to examine associations between measured conversion efficiency, active labour-market policy expenditure, their interaction, and social exclusion.
+- **Indicators**: Analysed NEET rates, in-work poverty rates, and the at-risk-of-poverty or social exclusion (AROPE) rates.
+- **Exploratory Extension**: Incorporated exploratory indicators capturing green and digital ("twin") transition readiness into an extended model specification to examine how structural transformation interacts with social inclusion outcomes.
+- **Case Study**: Conducted an institutional case study of Italy, focusing on territorial disparities, the school-to-work transition system, and its administrative capacity.
+
+## Bachelor's Thesis
+
+### Comparative Analysis of Factors Contributing to Better University Performance Through the Bologna Process: A Focus on Italian Educational Reforms
+
+*Kobe University, Faculty of Global Human Sciences \| 2023–2024*
+
+-   Conducted a comparative policy analysis of higher-education performance across 12 European countries using OECD *Education at a Glance* data and Microsoft Excel.
+-   **Methodology**: Applied **fuzzy-set Qualitative Comparative Analysis (fsQCA)** to examine configurations of five institutional conditions: university autonomy, evaluation systems, governance structures, public funding, and implementation of the Lisbon Recognition Convention.
+-   **Case Study**: Conducted an institutional case study of Italy, focusing on political instability and fragmented or discontinuous educational reforms.

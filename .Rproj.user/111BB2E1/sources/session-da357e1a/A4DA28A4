@@ -1,0 +1,31 @@
+{
+    "id": "A4DA28A4",
+    "path": "~/Academic Site/CV.qmd",
+    "project_path": "CV.qmd",
+    "type": "quarto_markdown",
+    "hash": "0",
+    "contents": "",
+    "dirty": false,
+    "created": 1796386125238.0,
+    "source_on_save": false,
+    "relative_order": 4,
+    "properties": {
+        "rmdVisualMode": "true",
+        "rmdVisualWrapConfigured": "true",
+        "source_window_id": "",
+        "Source": "Source",
+        "docOutlineVisible": "1",
+        "rmdVisualCollapsedChunks": "",
+        "cursorPosition": "22,0",
+        "scrollLine": "0",
+        "rmdVisualModeLocation": "2067:903.5"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1796390602,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1796390602713,
+    "read_only": false,
+    "read_only_alternatives": []
+}

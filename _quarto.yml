@@ -1,0 +1,24 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Ruka Sugimoto"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: research.qmd
+        text: Research
+      - href: CV.qmd
+        text: CV
+    right:
+      - icon: envelope
+        href: mailto:あなたのメールアドレス
+      - icon: github
+        href: https://github.com/Ruccola-roma
+
+format:
+  html:
+    theme: cosmo
+    toc: true
