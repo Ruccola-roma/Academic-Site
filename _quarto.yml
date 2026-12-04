@@ -14,9 +14,9 @@ website:
         text: CV
     right:
       - icon: envelope
-        href: mailto:あなたのメールアドレス
-      - icon: github
-        href: https://github.com/Ruccola-roma
+        href: mailto:ruka.sugimoto5@gmail.com
+      - icon: linkedin
+        href: https://www.linkedin.com/in/ruka-sugimoto
 
 format:
   html:

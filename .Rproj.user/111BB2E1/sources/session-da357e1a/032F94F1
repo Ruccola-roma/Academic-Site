@@ -3,7 +3,7 @@
     "path": "~/Academic Site/_quarto.yml",
     "project_path": "_quarto.yml",
     "type": "yaml",
-    "hash": "3806067633",
+    "hash": "179441483",
     "contents": "",
     "dirty": false,
     "created": 1796385951472.0,
@@ -12,15 +12,15 @@
     "properties": {
         "source_window_id": "",
         "Source": "Source",
-        "cursorPosition": "12,16",
-        "scrollLine": "0"
+        "cursorPosition": "18,55",
+        "scrollLine": "3"
     },
     "folds": "",
-    "lastKnownWriteTime": 1796388842,
+    "lastKnownWriteTime": 1796395547,
     "encoding": "UTF-8",
     "collab_server": "",
     "source_window": "",
-    "last_content_update": 1796388842183,
+    "last_content_update": 1796395547062,
     "read_only": false,
     "read_only_alternatives": []
 }

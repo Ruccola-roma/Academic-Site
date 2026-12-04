@@ -2,6 +2,22 @@
 title: "Short Curriculum Vitae"
 ---
 
+## RESEARCH TRAINING & ACADEMIC COLLABORATION
+
+**Intensive Course in Causal Inference with R \| Faculty of Law, Kobe University \|** *August 2024*
+
+\- Completed training in causal inference using R, covering regression analysis, propensity-score methods,
+
+difference-in-differences, regression discontinuity designs, and instrumental variables.
+
+\- Conducted hands-on exercises using R and RStudio.
+
+**Joint Sessions on Qualitative Comparative Analysis (QCA) \| Kobe University** **\|** *April – August 2024*
+
+\- Completed QCA-based replication exercises using R, covering crisp-set, fuzzy-set, multi-value, time-differencing, and temporal QCA.
+
+\- Participated in collaborative research sessions and workshops involving researchers and students from Waseda University and the University of Antwerp.
+
 ## SCHOLARSHIPS & AWARDS
 
 **Italian Government Scholarship (MAECI)** \| *Academic Year 2024/25 & 2025/26*
@@ -45,22 +61,6 @@ Recognized for proposing policy designs addressing Japan’s future social, poli
 **Group Presenter \| 43rd Nagoya Joint Seminar on International Relations \|** September 2021
 
 \- Delivered a collaborative presentation (*Determinants of the Electoral Gains of the Sweden Democrats: Shifting Nordic Migration Policies*) with teammates, examining political shifts and migration policy debates in the Nordic context.
-
-## RESEARCH TRAINING & ACADEMIC COLLABORATION
-
-**Intensive Course in Causal Inference with R \| Faculty of Law, Kobe University \|** *August 2024*
-
-\- Completed training in causal inference using R, covering regression analysis, propensity-score methods,
-
-difference-in-differences, regression discontinuity designs, and instrumental variables.
-
-\- Conducted hands-on exercises using R and RStudio.
-
-**Joint Sessions on Qualitative Comparative Analysis (QCA) \| Kobe University** **\|** *April – August 2024*
-
-\- Completed QCA-based replication exercises using R, covering crisp-set, fuzzy-set, multi-value, time-differencing, and temporal QCA.
-
-\- Participated in collaborative research sessions and workshops involving researchers and students from Waseda University and the University of Antwerp.
 
 ## **WORK EXPERIENCE**
 
