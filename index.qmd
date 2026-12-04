@@ -7,9 +7,6 @@ about:
     - icon: envelope
       text: Email
       href: mailto:ruka.sugimoto5@gmail.com
-    - icon: github
-      text: GitHub
-      href: https://github.com/Ruccola-roma/CV.git
     - icon: linkedin
       text: LinkedIn
       href: https://www.linkedin.com/in/ruka-sugimoto
