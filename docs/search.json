@@ -25,14 +25,14 @@
     "href": "index.html",
     "title": "Ruka Sugimoto",
     "section": "",
-    "text": "I am an early-career researcher in comparative public policy and political economy based in Rome, Italy.\nI hold a Master’s degree in European Studies (Law and Economics) from Sapienza University of Rome and a Bachelor’s degree specialised in Comparative Politics and International Relations from Kobe University (with an exchange year at the University of Bologna).\nMy central research interest is how welfare states distribute the costs and risks of structural change and ensure stable livelihoods and social inclusion during periods of transformation (especially, “Twin Transition”).\nThe development of artificial intelligence (AI) makes this question particularly pressing, yet its distributive consequences are not determined by technology alone. They also depend on how political actors define emerging challenges, how institutions shape available policy responses, and which forms of social protection citizens are willing to support.\nMethodologically, I combine quantitative approaches in R (Data Envelopment Analysis, Stochastic Frontier Analysis, fixed-effects panel regressions) with institutional case studies and Qualitative Comparative Analysis (QCA)."
+    "text": "I am an early-career researcher in comparative public policy and political economy, based in Rome, Italy.\nI hold a Master’s degree in European Studies (Law and Economics) from Sapienza University of Rome and a Bachelor’s degree in Global Cultures, specialising in Comparative Politics and International Relations, from Kobe University. I also studied at the University of Bologna as an exchange student.\nMy academic interests lie in comparative public policy, welfare states, and the relationship between institutional arrangements and socio-economic outcomes. I am particularly interested in how public policies address social inclusion, labour-market changes, and the challenges associated with the green and digital transitions.\nMy research combines quantitative and qualitative approaches. I have experience with empirical analysis in R, including Data Envelopment Analysis (DEA), Stochastic Frontier Analysis (SFA), and panel-data regression, as well as institutional case studies and Qualitative Comparative Analysis (QCA)."
   },
   {
     "objectID": "index.html#about-me",
     "href": "index.html#about-me",
     "title": "Ruka Sugimoto",
     "section": "",
-    "text": "I am an early-career researcher in comparative public policy and political economy based in Rome, Italy.\nI hold a Master’s degree in European Studies (Law and Economics) from Sapienza University of Rome and a Bachelor’s degree specialised in Comparative Politics and International Relations from Kobe University (with an exchange year at the University of Bologna).\nMy central research interest is how welfare states distribute the costs and risks of structural change and ensure stable livelihoods and social inclusion during periods of transformation (especially, “Twin Transition”).\nThe development of artificial intelligence (AI) makes this question particularly pressing, yet its distributive consequences are not determined by technology alone. They also depend on how political actors define emerging challenges, how institutions shape available policy responses, and which forms of social protection citizens are willing to support.\nMethodologically, I combine quantitative approaches in R (Data Envelopment Analysis, Stochastic Frontier Analysis, fixed-effects panel regressions) with institutional case studies and Qualitative Comparative Analysis (QCA)."
+    "text": "I am an early-career researcher in comparative public policy and political economy, based in Rome, Italy.\nI hold a Master’s degree in European Studies (Law and Economics) from Sapienza University of Rome and a Bachelor’s degree in Global Cultures, specialising in Comparative Politics and International Relations, from Kobe University. I also studied at the University of Bologna as an exchange student.\nMy academic interests lie in comparative public policy, welfare states, and the relationship between institutional arrangements and socio-economic outcomes. I am particularly interested in how public policies address social inclusion, labour-market changes, and the challenges associated with the green and digital transitions.\nMy research combines quantitative and qualitative approaches. I have experience with empirical analysis in R, including Data Envelopment Analysis (DEA), Stochastic Frontier Analysis (SFA), and panel-data regression, as well as institutional case studies and Qualitative Comparative Analysis (QCA)."
   },
   {
     "objectID": "index.html#research-interests",
@@ -46,7 +46,7 @@
     "href": "index.html#education",
     "title": "Ruka Sugimoto",
     "section": "Education",
-    "text": "Education\n\nM.A. in European Studies (Law and Economics), Sapienza University of Rome (2026), Faculty of Law — 110/110 cum laude\nExchange Programme in Political Sciences, University of Bologna (2022–2023)\nB.A. in Global Cultures (Comparative Politics & International Relations), Kobe University, Faculty of Global Human Sciences"
+    "text": "Education\n\nM.A. in European Studies (Law and Economics), Sapienza University of Rome (2026), Faculty of Law — 110/110 cum laude\nExchange Programme in Political Sciences, University of Bologna (2022–2023)\nB.A. in Global Cultures (Comparative Politics & International Relations), Kobe University, Faculty of Global Human Sciences\n\nAdditional Certificate of Completion: Kobe University Programme for European Studies (KUPES): Interdisciplinary programme covering EU law, economics, and society through English-taught coursework and EU–Japan comparative studies."
   },
   {
     "objectID": "index.html#languages",
@@ -96,5 +96,19 @@
     "title": "Research",
     "section": "Bachelor’s Thesis",
     "text": "Bachelor’s Thesis\n\nComparative Analysis of Factors Contributing to Better University Performance Through the Bologna Process: A Focus on Italian Educational Reforms\nKobe University, Faculty of Global Human Sciences | 2023–2024\n\nConducted a comparative policy analysis of higher-education performance across 12 European countries using OECD Education at a Glance data and Microsoft Excel.\nMethodology: Applied fuzzy-set Qualitative Comparative Analysis (fsQCA) to examine configurations of five institutional conditions: university autonomy, evaluation systems, governance structures, public funding, and implementation of the Lisbon Recognition Convention.\nCase Study: Conducted an institutional case study of Italy, focusing on political instability and fragmented or discontinuous educational reforms."
+  },
+  {
+    "objectID": "CV.html#research-training-academic-collaboration",
+    "href": "CV.html#research-training-academic-collaboration",
+    "title": "Short Curriculum Vitae",
+    "section": "RESEARCH TRAINING & ACADEMIC COLLABORATION",
+    "text": "RESEARCH TRAINING & ACADEMIC COLLABORATION\nIntensive Course in Causal Inference with R | Faculty of Law, Kobe University | August 2024\n- Completed training in causal inference using R, covering regression analysis, propensity-score methods,\ndifference-in-differences, regression discontinuity designs, and instrumental variables.\n- Conducted hands-on exercises using R and RStudio.\nJoint Sessions on Qualitative Comparative Analysis (QCA) | Kobe University | April – August 2024\n- Completed QCA-based replication exercises using R, covering crisp-set, fuzzy-set, multi-value, time-differencing, and temporal QCA.\n- Participated in collaborative research sessions and workshops involving researchers and students from Waseda University and the University of Antwerp."
+  },
+  {
+    "objectID": "CV.html#work-experience",
+    "href": "CV.html#work-experience",
+    "title": "Short Curriculum Vitae",
+    "section": "WORK EXPERIENCE",
+    "text": "WORK EXPERIENCE\nData Management Support | Japan Cultural Institute in Rome | April – May 2025\nOrganised and managed survey data using Microsoft Excel in a Japanese- and Italian-speaking environment.\nTeaching Assistant | Faculty of Global Human Sciences | Kobe University | April – August 2024\nSupported students’ written assignments and Excel tasks in seminars on intercultural understanding.\nProvided feedback on the structure and clarity of written work.\nEducational Tutor | Tomonokai Co., Ltd., Japan | 2021–2024\nProvided individualised tutoring in humanities and social sciences.\nTeaching Assistant – Summer Programme | Global Education Centre, Kobe University | August 2022\nSupported classroom communication in Japanese and Korean and assisted students with learning materials."
   }
 ]

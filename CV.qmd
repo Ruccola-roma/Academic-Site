@@ -45,3 +45,39 @@ Recognized for proposing policy designs addressing Japan’s future social, poli
 **Group Presenter \| 43rd Nagoya Joint Seminar on International Relations \|** September 2021
 
 \- Delivered a collaborative presentation (*Determinants of the Electoral Gains of the Sweden Democrats: Shifting Nordic Migration Policies*) with teammates, examining political shifts and migration policy debates in the Nordic context.
+
+## RESEARCH TRAINING & ACADEMIC COLLABORATION
+
+**Intensive Course in Causal Inference with R \| Faculty of Law, Kobe University \|** *August 2024*
+
+\- Completed training in causal inference using R, covering regression analysis, propensity-score methods,
+
+difference-in-differences, regression discontinuity designs, and instrumental variables.
+
+\- Conducted hands-on exercises using R and RStudio.
+
+**Joint Sessions on Qualitative Comparative Analysis (QCA) \| Kobe University** **\|** *April – August 2024*
+
+\- Completed QCA-based replication exercises using R, covering crisp-set, fuzzy-set, multi-value, time-differencing, and temporal QCA.
+
+\- Participated in collaborative research sessions and workshops involving researchers and students from Waseda University and the University of Antwerp.
+
+## **WORK EXPERIENCE**
+
+**Data Management Support \| Japan Cultural Institute in Rome** **\|** *April – May 2025*
+
+Organised and managed survey data using Microsoft Excel in a Japanese- and Italian-speaking environment.
+
+**Teaching Assistant \| Faculty of Global Human Sciences \| Kobe University** **\|** *April – August 2024*
+
+Supported students' written assignments and Excel tasks in seminars on intercultural understanding.
+
+Provided feedback on the structure and clarity of written work.
+
+**Educational Tutor \| Tomonokai Co., Ltd., Japan** **\|** *2021–2024*
+
+Provided individualised tutoring in humanities and social sciences.
+
+**Teaching Assistant – Summer Programme \| Global Education Centre, Kobe University** **\|** *August 2022*
+
+Supported classroom communication in Japanese and Korean and assisted students with learning materials.

@@ -17,15 +17,13 @@ about:
 
 ## About Me
 
-I am an early-career researcher in comparative public policy and political economy based in Rome, Italy.
+I am an early-career researcher in comparative public policy and political economy, based in Rome, Italy.
 
-I hold a Master’s degree in European Studies (Law and Economics) from **Sapienza University of Rome** and a Bachelor’s degree specialised in Comparative Politics and International Relations from **Kobe University** (with an exchange year at the **University of Bologna**).
+I hold a Master’s degree in European Studies (Law and Economics) from **Sapienza University of Rome** and a Bachelor’s degree in Global Cultures, specialising in Comparative Politics and International Relations, from **Kobe University**. I also studied at the **University of Bologna** as an exchange student.
 
-My central research interest is how welfare states distribute the costs and risks of structural change and **ensure stable livelihoods and social inclusion** during periods of transformation (especially, *"Twin Transition"*).
+My academic interests lie in comparative public policy, welfare states, and the relationship between institutional arrangements and socio-economic outcomes. I am particularly interested in how public policies address social inclusion, labour-market changes, and the challenges associated with the green and digital transitions.
 
-The development of artificial intelligence (AI) makes this question particularly pressing, yet its distributive consequences are not determined by technology alone. They also depend on how political actors define emerging challenges, how institutions shape available policy responses, and which forms of social protection citizens are willing to support.
-
-Methodologically, I combine quantitative approaches in R (Data Envelopment Analysis, Stochastic Frontier Analysis, fixed-effects panel regressions) with institutional case studies and Qualitative Comparative Analysis (QCA).
+My research combines quantitative and qualitative approaches. I have experience with empirical analysis in R, including Data Envelopment Analysis (DEA), Stochastic Frontier Analysis (SFA), and panel-data regression, as well as institutional case studies and Qualitative Comparative Analysis (QCA).
 
 ## Research Interests
 
@@ -42,6 +40,8 @@ Methodologically, I combine quantitative approaches in R (Data Envelopment Analy
 -   **Exchange Programme in Political Sciences**, University of Bologna (2022–2023)
 
 -   **B.A. in Global Cultures (Comparative Politics & International Relations)**, Kobe University, Faculty of Global Human Sciences
+
+    - Additional Certificate of Completion: *Kobe University Programme for European Studies (KUPES)*: Interdisciplinary programme covering EU law, economics, and society through English-taught coursework and EU–Japan comparative studies.
 
 ## Languages
 
