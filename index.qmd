@@ -17,7 +17,9 @@ about:
 
 ## About Me
 
-I am an early-career researcher in comparative public policy and political economy based in Rome, Italy. I hold a Master’s degree in European Studies (Law and Economics) from **Sapienza University of Rome** and a Bachelor’s degree specialised in Comparative Politics and International Relations from **Kobe University** (with an exchange year at the **University of Bologna**).
+I am an early-career researcher in comparative public policy and political economy based in Rome, Italy.
+
+I hold a Master’s degree in European Studies (Law and Economics) from **Sapienza University of Rome** and a Bachelor’s degree specialised in Comparative Politics and International Relations from **Kobe University** (with an exchange year at the **University of Bologna**).
 
 My central research interest is how welfare states distribute the costs and risks of structural change and **ensure stable livelihoods and social inclusion** during periods of transformation (especially, *"Twin Transition"*).
 
@@ -31,7 +33,7 @@ Methodologically, I combine quantitative approaches in R (Data Envelopment Analy
 -   Administrative Capacity & Policy Implementation
 -   Social Investment, Welfare States & Labor Markets
 -   Governance of the Green and Digital (Twin) Transitions
--   Quantitative & Configurational Methods (DEA, SFA, Panel Econometrics, fsQCA)
+-   Quantitative & Configurational Methods (DEA, SFA, Panel Econometrics, QCA)
 
 ## Education
 
