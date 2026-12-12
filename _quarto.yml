@@ -17,6 +17,8 @@ website:
         href: mailto:ruka.sugimoto5@gmail.com
       - icon: linkedin
         href: https://www.linkedin.com/in/ruka-sugimoto
+  page-footer:
+            center: "© 2026 Ruka Sugimoto. All rights reserved."
 
 format:
   html:

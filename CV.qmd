@@ -2,13 +2,31 @@
 title: "Short Curriculum Vitae"
 ---
 
-## RESEARCH TRAINING & ACADEMIC COLLABORATION
+## Education
+
+**Master's Degree in [European Studies (LM-90)](https://corsidilaurea.uniroma1.it/en/course/33468/objectives)** \| Department of Legal and Economic Studies, Faculty of Law, Sapienza University of Rome, Italy \| *September 2024 – October 2026*
+
+-   Final Grade: 110/110 cum laude
+
+-   Specialization: Law & Economics
+
+-   English-taught interdisciplinary programme
+
+**Bachelor of Arts in [Global Cultures](https://www.fgh.kobe-u.ac.jp/ja#/en) (Comparative Politics & International Relations)** \| Department of Global Cultures, Faculty of Global Human Sciences, Kobe University, Japan \| *April 2020 – March 2024*
+
+-   Focus: Comparative Politics & International Relations ([on the official pamphlet](https://web-pamphlet.jp/kobe-u/2026f18/#page=19))
+
+-   Additional Certificate of Completion: [*Kobe University Programme for European Studies (KUPES)*](https://www.iphe.kobe-u.ac.jp/eup/english/): Interdisciplinary programme covering EU law, economics, and society through English-taught coursework and EU–Japan comparative studies.
+
+**Exchange Programme in Political Sciences**, University of Bologna, Italy \| *September 2022 – July 2023*
+
+-   Coursework: International Relations, Political Economy, Economics, and EU Institutions
+
+## Research Training
 
 **Intensive Course in Causal Inference with R \| Faculty of Law, Kobe University \|** *August 2024*
 
-\- Completed training in causal inference using R, covering regression analysis, propensity-score methods,
-
-difference-in-differences, regression discontinuity designs, and instrumental variables.
+\- Completed training in causal inference using R, covering regression analysis, propensity-score methods, difference-in-differences, regression discontinuity designs, and instrumental variables.
 
 \- Conducted hands-on exercises using R and RStudio.
 
@@ -16,9 +34,9 @@ difference-in-differences, regression discontinuity designs, and instrumental va
 
 \- Completed QCA-based replication exercises using R, covering crisp-set, fuzzy-set, multi-value, time-differencing, and temporal QCA.
 
-\- Participated in collaborative research sessions and workshops involving researchers and students from Waseda University and the University of Antwerp.
+\- Participated in collaborative training sessions and workshops involving researchers and students from Waseda University and the University of Antwerp.
 
-## SCHOLARSHIPS & AWARDS
+## Scholarships & Awards
 
 **Italian Government Scholarship (MAECI)** \| *Academic Year 2024/25 & 2025/26*
 
@@ -36,7 +54,7 @@ Japanese government-funded scholarship promoting international student mobility 
 
 Recognized for proposing policy designs addressing Japan’s future social, political, and governance challenges.
 
-## POLICY & INTERNATIONAL ACTIVITIES
+## Policy & International Activities
 
 **NEXT Young Talents \| ISPI, Bocconi University, and OECD** **\|** *February – May 2026*
 
@@ -62,7 +80,7 @@ Recognized for proposing policy designs addressing Japan’s future social, poli
 
 \- Delivered a collaborative presentation (*Determinants of the Electoral Gains of the Sweden Democrats: Shifting Nordic Migration Policies*) with teammates, examining political shifts and migration policy debates in the Nordic context.
 
-## **WORK EXPERIENCE**
+## **Work Experience**
 
 **Data Management Support \| Japan Cultural Institute in Rome** **\|** *April – May 2025*
 

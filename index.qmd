@@ -20,14 +20,15 @@ I hold a Master’s degree in European Studies (Law and Economics) from **Sapie
 
 My academic interests lie in comparative public policy, welfare states, and the relationship between institutional arrangements and socio-economic outcomes. I am particularly interested in how public policies address social inclusion, labour-market changes, and the challenges associated with the green and digital transitions.
 
-My research combines quantitative and qualitative approaches. I have experience with empirical analysis in R, including Data Envelopment Analysis (DEA), Stochastic Frontier Analysis (SFA), and panel-data regression, as well as institutional case studies and Qualitative Comparative Analysis (QCA).
+My research combines quantitative and qualitative approaches. 
+I have experience  in empirical analysis using R, including Data Envelopment Analysis (DEA), Stochastic Frontier Analysis (SFA), and panel-data regression, as well as institutional case studies and Qualitative Comparative Analysis (QCA).
 
 ## Research Interests
 
 -   Comparative Public Policy & Public Administration
 -   Administrative Capacity & Policy Implementation
 -   Social Investment, Welfare States & Labour Markets
--   Governance of the Green and Digital (Twin) Transitions
+-   Governance of the Green and Digital Transitions
 -   Quantitative & Configurational Methods (DEA, SFA, Panel Econometrics, QCA)
 
 ## Education
@@ -43,7 +44,7 @@ My research combines quantitative and qualitative approaches. I have experience 
 ## Languages
 
 -   **Japanese**: Native
--   **English**: C1
--   **Italian**: C1
--   **French**: B1
--   **Korean**: A2
+-   **English**: C1 (IELTS Academic, 2024)
+-   **Italian**: C1 (self-assessed; PLIDA B2 certified, 2025)
+-   **French**: B1 (self-assessed)
+-   **Korean**: A2 (self-assessed)
