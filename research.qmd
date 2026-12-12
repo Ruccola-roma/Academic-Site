@@ -8,7 +8,7 @@ title: "Research"
 
 *Research collaboration with Prof. Angelo Castaldo (Sapienza University of Rome)*
 
--   Extends cross-national efficiency modeling of European social expenditure using **panel Stochastic Frontier Analysis (SFA)** (comparing time-varying inefficiency models and true fixed-effects specifications) to disentangle structural constraints from institutional inefficiency.
+-   Extends cross-national efficiency modeling of European social expenditure to disentangle structural constraints from institutional inefficiency.
 
 ## Master’s Thesis
 
